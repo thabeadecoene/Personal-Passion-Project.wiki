@@ -2,7 +2,7 @@
 
 []
 
-Ik startte mijn onderzoek naar alle vzw’s gesitueerd in België. Ik vond een lijst op [[vrijwilligers.be](http://vrijwilligers.be/)](http://vrijwilligers.be) waar alle, maar dan ook echt alle vzw’s opgelijst staan van A-Z. Ik ging door de lijst en noteerde (naast vzw’s waar ik zelf aan dacht) de organisaties die me aanspreekten. Dit waren er een hele hoop. 
+Ik startte mijn onderzoek naar alle vzw’s gesitueerd in België. Ik vond een lijst op [vrijwilligers.be](http://vrijwilligers.be/)](http://vrijwilligers.be) waar alle, maar dan ook echt alle vzw’s opgelijst staan van A-Z. Ik ging door de lijst en noteerde (naast vzw’s waar ik zelf aan dacht) de organisaties die me aanspreekten. Dit waren er een hele hoop. 
 
 ## Donderdag 3 november
 
