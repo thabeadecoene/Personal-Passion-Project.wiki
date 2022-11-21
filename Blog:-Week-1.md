@@ -14,4 +14,4 @@ In FigJam ging ik aan de slag met het verder divergeren van de overgebleven orga
 
 ## Maandag 7 november
 
-Ik bleef de afgelopen dagen toch wel met het Safe ‘n Sound idee in mijn hoofd zitten dus heb ik een mail gestuurd naar hun met de vraag of een applicatie/tool maken die de informatie bevat over drugs wel nodig is voor hun. Daarnaast heb ik ook gevraagd
+Ik bleef de afgelopen dagen toch wel met het Safe ‘n Sound idee in mijn hoofd zitten dus heb ik een mail gestuurd naar hun met de vraag of een applicatie/tool maken die de informatie bevat over drugs wel nodig is voor hun. Daarnaast vroeg ik ook of ze eventueel een andere onderzoeksvraag hadden waar ik mijn tanden kon inzetten.
