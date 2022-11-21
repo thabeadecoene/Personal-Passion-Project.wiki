@@ -32,11 +32,11 @@ Has the necessary artistic design skills and knowledge of the medium to realise 
 
 When developing a digital interactive project, starts with an inquisitive and empathic attitude that takes into account both the individuality and that of the stakeholders and the context. 
 
-**OLR05-G-02**    Always looks at an issue from several points of view and puts himself/herself automatically in the position of the stakeholders.
+**OLR05-G-02** Always looks at an issue from several points of view and puts himself/herself automatically in the position of the stakeholders.
 
-**OLR05-G-03 **   Tests the design choices made with the stakeholders in an iterative process.
+**OLR05-G-03** Tests the design choices made with the stakeholders in an iterative process.
 
-**OLR05-G-05**    Is oriented towards an optimal and smooth user experience.
+**OLR05-G-05** Is oriented towards an optimal and smooth user experience.
 
 ## OLR.6. COMMUNICATION
 
@@ -60,6 +60,18 @@ Follows and critically evaluates domain-specific international trends and evolut
 
 **OLR07-X-01** Voluntarily searches for new technical innovations and trends in the sector.
 
-**OLR07-X-02**    Classifies new information sources from the international sector according to the fact whether or not these are innovative or trendsetting.
+**OLR07-X-02** Classifies new information sources from the international sector according to the fact whether or not these are innovative or trendsetting.
+
+## OLR.10. SELF-CRITICISM
+
+Has a critical and inquisitive attitude towards own creations.
+
+**OLR10-G-02** Can synthetize feedback of several parties and convert it into his/her own substantiated choices.
+
+**OLR10-G-03** Searches feedback in several ways both of peers and superiors during the design process of a creative multimedia application.
+
+**OLR10-G-04** Continuously critically assesses the design made.
+
+**OLR10-X-01** Gives feedback to peers in a constructive way.
 
 
