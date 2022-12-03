@@ -13,3 +13,5 @@ Ik besloot om een paar video's te kijken in verband met (re)branding zodat ik to
 
 Ik verzamelde verschillende data over Safe 'n Sound, zodat ik volledig kan begrijpen waar ze nu echt voor staan en wat ze willen doen. Zo kan ik uiteindelijk de juiste designkeuzes maken.
 
+Als laatste schetste ik ook al enkele logo-voorstellen die momenteel in mijn hoofd zaten, zodat ze zwart op wit stonden.
+
