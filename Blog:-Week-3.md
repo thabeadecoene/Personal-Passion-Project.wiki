@@ -10,5 +10,16 @@ Ik sliep een nachtje over de moodboards en vroeg ook wat raad aan peers zodat ik
 
 <img width="698" alt="Screenshot 2022-12-03 at 15 07 54" src="https://user-images.githubusercontent.com/91020807/205444946-4037b4f0-2013-4290-bd37-d0aea1cae171.png">
 
+## Zaterdag 3 December 
+
+* pitch voorbereiden
+* core project statement
+* work schedule
+
+## Zondag 4 December
+
+* pitch voorbereiden
+
+
 
 
