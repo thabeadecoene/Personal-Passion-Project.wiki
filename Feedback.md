@@ -5,4 +5,4 @@
 * Wil ik te veel doen?
 * Wel duidelijk waar ik van kom (rebranding nodig voor Safe 'n Sound)
 * Branding is niet gewoon logo en kleur (gedeeltelijke rebranding + antwoord: design guide)
-
+* design stijl? design richtin?
