@@ -62,5 +62,9 @@ Vandaag was het officieel het moment om te pitchen, hier stelde ik mijn idee voo
 
 Vandaag kreeg ik de feedback van Frédéric binnen i.v.m. de pitch die ik maandag deed.
 
+## Donderdag 29 December
+
+Na enkele weken bezig te zijn geweest met de bachelorproef en enkele dagen vrijgenomen te hebben is het terug tijd om de PPP de hervatten. Ik begon allereerst met alle zaken qua feedback en bedenkingen op een rijtje te zetten zodat ik mezelf genoeg uitdaag, maar terwijl niet te veel hooi op men vork neem.
+
 
 
