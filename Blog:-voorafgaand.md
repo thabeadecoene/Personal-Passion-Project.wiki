@@ -1,5 +1,5 @@
 ## Woensdag 2 november
-[[OLR02-G-04]](https://github.com/thabeadecoene/Personal-Passion-Project/wiki/Proces-reports#olr2-design-thinking---research--through-design---projectmanagement)
+[[OLR02-G-04]](https://github.com/thabeadecoene/Personal-Passion-Project/wiki/Process-reports#olr2-design-thinking---research--through-design---projectmanagement)
 
 Ik startte mijn onderzoek naar alle vzw’s gesitueerd in België. Ik vond een lijst op [vrijwilligers.be](http://vrijwilligers.be) waar alle, maar dan ook echt alle vzw’s opgelijst staan van A-Z. Ik ging door de lijst en noteerde (naast vzw’s waar ik zelf aan dacht) de organisaties die me aanspreekten. Dit waren er een hele hoop. 
 
