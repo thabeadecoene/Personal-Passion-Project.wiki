@@ -10,7 +10,7 @@ Ik begon vandaag met het verfijnen van het logo-ontwerp waar ik momenteel het me
 
 ## Dinsdag 10 Januari
 
-Vandaag speelde ik met wat gradiënts en begon ik met het verder opstellen van het brand book.
+Vandaag speelde ik met wat gradiënts en begon ik met het verder opstellen van het brand book, om zo een beter inzicht te krijgen over de branding momenteel.
 
 ![bookfront](https://user-images.githubusercontent.com/91020807/212362122-e223b146-6677-4fe4-87a7-5d5150b3907a.png)
 ![Middle_Brandbook](https://user-images.githubusercontent.com/91020807/212362137-8233aa80-a7df-4719-9c17-6a8521979be2.png)
@@ -18,9 +18,9 @@ Vandaag speelde ik met wat gradiënts en begon ik met het verder opstellen van h
 
 ## Woensdag 11 Januari
 
-- brandbook verder aanvullen
+Vandaag werkte ik verder aan het brand book voor Safe 'n Sound als voorbereiding op het coaching moment met Cami morgen. Ook probeerde ik met de huidige branding al wat UI elementen te creëren.
 
-
+(fotos)
 
 ## Donderdag 12 Januari
 
