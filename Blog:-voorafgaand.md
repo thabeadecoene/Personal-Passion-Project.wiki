@@ -65,10 +65,3 @@ Vandaag kreeg ik de feedback van Frédéric binnen i.v.m. de pitch die ik maanda
 ## Donderdag 29 December
 
 Na enkele weken bezig te zijn geweest met de bachelorproef en enkele dagen vrijgenomen te hebben is het terug tijd om de PPP de hervatten. Ik begon allereerst met alle zaken qua feedback en bedenkingen op een rijtje te zetten zodat ik mezelf genoeg uitdaag, maar terwijl niet te veel hooi op men vork neem.
-
-## Donderdag 29 December tot Vrijdag 6 Januari
-
-Ik ben de afgelopen dagen vooral bezig geweest met het opstellen van het brand book van Safe 'n Sound. 
-
-
-
