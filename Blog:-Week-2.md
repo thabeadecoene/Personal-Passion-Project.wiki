@@ -1,0 +1,30 @@
+### Maandag 16 Januari
+
+Vandaag begon ik met het verder uitwerken van de visuele elementen. Zo nam ik de ballonhond van op de affiche nog eens onder handen en sbesloot ik om Blender te openen. Hier begon ik aan met de instelling dat ik de zaken die ik wil realiseren eerst zal proberen voordat ik ze uitsluit. Zo ga ik dan ook proberen om zo realistisch mogelijk te werken om zo clean beelden te krijgen. 
+
+De ballonhond maakte ik doorzichtig en ik besloot om er pillen in te steken. Na hier met physics en materials gewerkt te hebben kwam ik met het idee om een anticonceptiehond te maken. Zo maakte ik van het materiaal een mattere textuur zodat dit begint te lijken op een condoom en vulde ik de hond met de pil. 
+
+
+![untitled](https://user-images.githubusercontent.com/91020807/213154875-b8f23bf8-f61e-4bb2-8c4a-055571e296ae.png)
+![BalloonDog_pills_morelight](https://user-images.githubusercontent.com/91020807/213154949-d3b04adb-eac4-4117-a088-6ef29554bfff.png)
+![matteballoondog](https://user-images.githubusercontent.com/91020807/213155199-a6a21571-8aef-4efe-b625-c2aa831d10cb.png)
+
+
+
+### Dinsdag 17 Januari
+
+Ik tweakte nog wat zaken aan de ballonhond totdat ik een beeld had waar ik toch wel overtuigd door was. Een tweede beeld dat ik wou creëeren was een beeld tegen het mengen van verschillende drugs. Ik dacht dus om een soort zi-lock bag te maken met daarin verschillende drugs zoals XTC, LSD en cocaïne. Ik begon dus allereerst met het modelen van het zakje, ik werkte met hetzelfde materiaal als de ballonhond, maar ik paste enkele instellingen aan. Dan modelde ik de pillen en zette ik er noise-texture op zoals bij echte pillen. Ook creëerde ik cut-outs in de pillen omdat dit in het echt ook gedaan wordt. Om af te sluiten wou ik dan nog cocaïne toevoegen aan het beeld maar ik had nog te weinig korrels voor wat mijn computer aankan, dus zal ik hiervoor een andere oplossing moeten zoeken.
+
+![balloondog_final](https://user-images.githubusercontent.com/91020807/213155000-327f2756-bc4e-4e2c-8b02-eb51c15bc234.png)
+![Pill bag warning v2](https://user-images.githubusercontent.com/91020807/213155899-8b3cf38e-ac25-4aad-abaa-4913da553881.png)
+
+
+### Woensdag 18 Januari
+
+### Donderdag 19 Januari
+
+### Vrijdag 20 Januari
+
+### Zaterdag 21 Januari
+
+### Zondag 22 Januari
