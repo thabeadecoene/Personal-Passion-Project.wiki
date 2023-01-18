@@ -15,4 +15,10 @@
 
 Het kan een grote hulp zijn als ik nog eens contact opneem met Safe 'n Sound om wat verdere vragen te stellen over hoe zij in de markt staan. Het is nog steeds goed dat ik de rebranding wil aanpakken, maar ik zal toch nog eens moeten nadenken over wat ik met met de branding ga doen (website, sociale media, campagne). Om hier de keuze in te maken kan ik een user journey opstellen en wat verder onderzoek doen.
 
+### Woensdag 18 Januari door _coach_
+
+Voor het coaching met Cami had ik een aantal vragen voorbereid. Ik zit nog altijd een beetje vast bij de verdere uitwerking van de rebranding, maar toch is het voor mij wel al duidelijker dat een campagne opstellen veel meer waarde heeft dan simpelweg hun oude website te redesignen, dus zal ik mij hier eens verder in verdiepen. Er moet allessinds een boodschap in de uitwerking zitten anders heeft de rebranding niet zo veel waarde.
+
+Ik toonde ook de visuele elementen die ik de afgelopen dagen maakte, waar Cami mij op wist te vertellen dat het beeld leuk is om naar te kijken, maar dat het nog geen doel heeft. Campagnes worden opgesteld door strategiën, gaat het bijvoorbeeld over awareness of moet de doelgroep eerder iets doen? Ook moet ik nadenken over waar de campagne zal plaatsvinden (op straat, op sociale media, op een site). Indien ik dan kies om een campagne uit te werken zal het hele verhaal van de rebranding ook meer tot stand komen. 
+
 
