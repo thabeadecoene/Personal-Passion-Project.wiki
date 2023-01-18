@@ -26,6 +26,17 @@ Designing Interfaces Book by Jenifer Tidwell
 
 [Artikel Knack](https://www.knack.be/nieuws/belgie/maatschappij/festivalgangers-gebruiken-nu-eenmaal-drugs-wij-proberen-vooral-de-schade-te-beperken/)
 
-## Drugs Awareness Campaigns
+## Campaigns
 
-[Party Smarter](https://drugaware.com.au/about-us/current-campaigns/party-smarter/#About-the-campaign)
+[Party Smarter](https://drugaware.com.au/about-us/current-campaigns/party-smarter/#About-the-campaign) (Drugs Awareness)
+
+[6 Steps to Develop a Winning Marketing Campaign](https://www.i7marketing.com/blog/internetmarketing/6-steps-develop-winning-marketing-campaign)
+
+[5 Essential Elements of Every Successful Marketing Campaign](https://www.inneractionmedia.com/blog/5-essential-elements-of-every-successful-marketing-campaign)
+
+[3 Keys to a Successful Marketing Campaign](https://www.profit.co/blog/okr-university/3-keys-to-a-successful-marketing-campaign/)
+
+[The Ultimate Guide to Marketing Campaigns](https://blog.hubspot.com/marketing/marketing-campaigns)
+
+[The 18 Most Creative Ad Campaigns in History](https://blog.hubspot.com/marketing/best-advertisements)
+
