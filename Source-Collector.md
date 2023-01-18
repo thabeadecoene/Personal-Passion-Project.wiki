@@ -26,6 +26,8 @@ Designing Interfaces Book by Jenifer Tidwell
 
 [Artikel Knack](https://www.knack.be/nieuws/belgie/maatschappij/festivalgangers-gebruiken-nu-eenmaal-drugs-wij-proberen-vooral-de-schade-te-beperken/)
 
+[Rave Safe](https://safensound.be/?product=rave-safe)
+
 ## Campaigns
 
 [Party Smarter](https://drugaware.com.au/about-us/current-campaigns/party-smarter/#About-the-campaign) (Drugs Awareness)
