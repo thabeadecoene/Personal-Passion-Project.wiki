@@ -21,6 +21,19 @@ Ik tweakte nog wat zaken aan de ballonhond totdat ik een beeld had waar ik toch 
 
 ### Woensdag 18 Januari
 
+Na het coaching moment met Cami ging ik aan de slag met het onderzoeken van de strategie bij marketing en advertisement campagnes. Hier haalde ik toch wel een aantal interessante zaken uit. Als campagne zou ik verder bouwen op de Rave Safe campagne die Safe 'n Sound momenteel al heeft.
+
+<img width="848" alt="Screenshot 2023-01-19 at 13 44 31" src="https://user-images.githubusercontent.com/91020807/213446285-0bfeb080-d279-4cc5-a13a-2e6705ab3c44.png">
+
+Ik probeerde opnieuw een poster-design te maken maar merkte wel dat ik hier toch wat moeilijkheden mee heb aangezien ik het gewend ben om interfaces te designen.
+
+![557](https://user-images.githubusercontent.com/91020807/213451345-20be68a4-4091-4f9d-9ecc-fcfbb27542c6.png)
+
+Als laatste ging ik dan aan de slag met het maken van een nieuwe visual in Blender. Hieronder kan je al een aantal iteraties zien.
+
+<img width="863" alt="Screenshot 2023-01-19 at 14 08 52" src="https://user-images.githubusercontent.com/91020807/213451424-a632cbae-5e59-42e2-83c3-1e7c39b47455.png">
+
+
 ### Donderdag 19 Januari
 
 ### Vrijdag 20 Januari
