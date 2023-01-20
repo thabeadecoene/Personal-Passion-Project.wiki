@@ -42,3 +42,11 @@ Designing Interfaces Book by Jenifer Tidwell
 
 [The 18 Most Creative Ad Campaigns in History](https://blog.hubspot.com/marketing/best-advertisements)
 
+## Design
+
+[The 12 Most Inspiring Graphic Design Trends of 2022](https://99designs.be/blog/trends/graphic-design-trends-2022/#:~:text=The%20graphic%20design%20trends%20of,year%20they%20effectively%20will%20be.)
+
+[Top Graphic Design Trends 2023: Shaping the New Reality](https://www.youtube.com/watch?v=WYUgVES8ROk)
+
+[THE BIGGEST DESIGN TRENDS OF 2022](editorx.com/shaping-design/digital-design-trends-2022)
+
