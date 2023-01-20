@@ -2,22 +2,15 @@
 
 Vandaag begon ik met het verder uitwerken van de visuele elementen. Zo nam ik de ballonhond van op de affiche nog eens onder handen en sbesloot ik om Blender te openen. Hier begon ik aan met de instelling dat ik de zaken die ik wil realiseren eerst zal proberen voordat ik ze uitsluit. Zo ga ik dan ook proberen om zo realistisch mogelijk te werken om zo clean beelden te krijgen. 
 
-De ballonhond maakte ik doorzichtig en ik besloot om er pillen in te steken. Na hier met physics en materials gewerkt te hebben kwam ik met het idee om een anticonceptiehond te maken. Zo maakte ik van het materiaal een mattere textuur zodat dit begint te lijken op een condoom en vulde ik de hond met de pil. 
+De ballonhond maakte ik doorzichtig en ik besloot om er pillen in te steken. Na hier met physics en materials gewerkt te hebben kwam ik met het idee om een anticonceptiehond te maken. Zo maakte ik van het materiaal een mattere textuur zodat dit begint te lijken op een condoom en vulde ik de hond met meerdere anticonceptiepillen. 
 
-
-![untitled](https://user-images.githubusercontent.com/91020807/213154875-b8f23bf8-f61e-4bb2-8c4a-055571e296ae.png)
-![BalloonDog_pills_morelight](https://user-images.githubusercontent.com/91020807/213154949-d3b04adb-eac4-4117-a088-6ef29554bfff.png)
-![matteballoondog](https://user-images.githubusercontent.com/91020807/213155199-a6a21571-8aef-4efe-b625-c2aa831d10cb.png)
-
-
+![image](https://user-images.githubusercontent.com/91020807/213680025-48645d33-06d0-4e31-ad61-97564ac9c415.png)
 
 ### Dinsdag 17 Januari
 
 Ik tweakte nog wat zaken aan de ballonhond totdat ik een beeld had waar ik toch wel overtuigd door was. Een tweede beeld dat ik wou creëeren was een beeld tegen het mengen van verschillende drugs. Ik dacht dus om een soort zi-lock bag te maken met daarin verschillende drugs zoals XTC, LSD en cocaïne. Ik begon dus allereerst met het modelen van het zakje, ik werkte met hetzelfde materiaal als de ballonhond, maar ik paste enkele instellingen aan. Dan modelde ik de pillen en zette ik er noise-texture op zoals bij echte pillen. Ook creëerde ik cut-outs in de pillen omdat dit in het echt ook gedaan wordt. Om af te sluiten wou ik dan nog cocaïne toevoegen aan het beeld maar ik had nog te weinig korrels voor wat mijn computer aankan, dus zal ik hiervoor een andere oplossing moeten zoeken.
 
-![balloondog_final](https://user-images.githubusercontent.com/91020807/213155000-327f2756-bc4e-4e2c-8b02-eb51c15bc234.png)
-![Pill bag warning v2](https://user-images.githubusercontent.com/91020807/213155899-8b3cf38e-ac25-4aad-abaa-4913da553881.png)
-
+![image](https://user-images.githubusercontent.com/91020807/213682042-c18c1d2f-2ec9-4be3-8d9f-b0570bf80865.png)
 
 ### Woensdag 18 Januari
 
@@ -33,8 +26,15 @@ Als laatste ging ik dan aan de slag met het maken van een nieuwe visual in Blend
 
 <img width="863" alt="Screenshot 2023-01-19 at 14 08 52" src="https://user-images.githubusercontent.com/91020807/213451424-a632cbae-5e59-42e2-83c3-1e7c39b47455.png">
 
-
 ### Donderdag 19 Januari
+
+Aangezien de visual met het zakje over het combineren van drugs gaat moest ik toch wel nog extra zaken toevoegen. Gisteren probeerde ik al om met particles cocaïne in het zakje te laten vallen, maar dit werd al snel te zwaar voor mijn laptop, dus moest ik een andere oplossing zoeken. Ik besloot dus om de cocaïne een object te laten zijn die ik dan bedekte met het snow-material die Blender al bevat. De vorm van de pillen besloot ik om simpel te houden en er cirkels van te maken. Ik voegde ook 2 LSD-zegels toe en een rietje. Als laatste paste ik nog wat zaken aan aan het zakje zodat dit toch wel meer lijkt op een zip-lock bag.
+ 
+![image](https://user-images.githubusercontent.com/91020807/213683704-09412039-d690-4d5b-a8fb-14a76b6fe2b2.png)
+
+Ik experimenteerde ook nog wat met het condoom-model die ik maakte, maar hier is er nog wat werk nodig.
+
+![image](https://user-images.githubusercontent.com/91020807/213685385-c871adbf-6e18-4dd6-aa3f-daf0c0f70d66.png)
 
 ### Vrijdag 20 Januari
 
