@@ -38,6 +38,10 @@ Ik experimenteerde ook nog wat met het condoom-model die ik maakte, maar hier is
 
 ### Vrijdag 20 Januari
 
+Vandaag werkte ik naast dat ik nog wat onderzoek deed, vooral verder in Blender. Ik maakte een nieuwe visual in verband met roken, waarvan de quote luidt 'You take my breath away'. Dit is een quote uit de Rave Safe campagne van Safe 'n Sound. Ik begon hier met het maken van de welgekende doorzichtige asbak en voegde daar een sigaret aan toe. Ik speelde vervolgend met het smoke-effect in Blender, maar zou hier toch nog wat meer aan willen werken. Ook maakte ik een BIC-aansteker en voegde ik een puffer toe.
+
+![image](https://user-images.githubusercontent.com/91020807/213870705-98dd0ef2-db43-4b2f-bc2d-c6418a51bfbc.png)
+
 ### Zaterdag 21 Januari
 
 ### Zondag 22 Januari
