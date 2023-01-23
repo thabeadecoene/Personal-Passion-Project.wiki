@@ -44,4 +44,9 @@ Vandaag werkte ik naast dat ik nog wat onderzoek deed, vooral verder in Blender.
 
 ### Zaterdag 21 Januari
 
+Vandaag werkte ik verder aan de afbeelding in verband met roken. Ik vond de aansteker niet realistisch genoeg dus werkte ik hier nog wat aan verder. Zo voegde ik het logo toe op het metalen stuk, maar ook op het gekleurde deel van de aansteker. Ik paste het metalen materiaal nog wat aan door er scratches aan toe te voegen. Ik renderde ook alle voorgaande visuals met een doorzichtige achtergrond zodat ik deze als png kan gebruiken
+
+<img width="399" alt="Screenshot 2023-01-23 at 20 12 41" src="https://user-images.githubusercontent.com/91020807/214128848-68d6512a-41a1-4334-ad78-d74f0cf9d31c.png">
+
+
 ### Zondag 22 Januari
