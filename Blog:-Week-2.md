@@ -50,3 +50,7 @@ Vandaag werkte ik verder aan de afbeelding in verband met roken. Ik vond de aans
 
 
 ### Zondag 22 Januari
+
+- patroon
+- posters
+- inspiratie
