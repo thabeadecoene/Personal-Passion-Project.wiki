@@ -32,7 +32,7 @@ Aangezien de visual met het zakje over het combineren van drugs gaat moest ik to
  
 ![image](https://user-images.githubusercontent.com/91020807/213683704-09412039-d690-4d5b-a8fb-14a76b6fe2b2.png)
 
-Ik experimenteerde ook nog wat met het condoom-model die ik maakte, maar hier is er nog wat werk nodig.
+Ik experimenteerde ook nog met het condoom-model die ik maakte, maar hier is er nog werk nodig.
 
 ![image](https://user-images.githubusercontent.com/91020807/213685385-c871adbf-6e18-4dd6-aa3f-daf0c0f70d66.png)
 
@@ -44,13 +44,21 @@ Vandaag werkte ik naast dat ik nog wat onderzoek deed, vooral verder in Blender.
 
 ### Zaterdag 21 Januari
 
-Vandaag werkte ik verder aan de afbeelding in verband met roken. Ik vond de aansteker niet realistisch genoeg dus werkte ik hier nog wat aan verder. Zo voegde ik het logo toe op het metalen stuk, maar ook op het gekleurde deel van de aansteker. Ik paste het metalen materiaal nog wat aan door er scratches aan toe te voegen. Ik renderde ook alle voorgaande visuals met een doorzichtige achtergrond zodat ik deze als png kan gebruiken
+Vandaag werkte ik verder aan de afbeelding in verband met roken. Ik vond de aansteker niet realistisch genoeg dus werkte ik hier nog aan verder. Zo voegde ik het logo toe op het metalen stuk, maar ook op het gekleurde deel van de aansteker. Ik paste het metalen materiaal nog aan door er scratches aan toe te voegen. Ik renderde ook alle voorgaande visuals met een doorzichtige achtergrond zodat ik deze als png kan gebruiken
 
 <img width="399" alt="Screenshot 2023-01-23 at 20 12 41" src="https://user-images.githubusercontent.com/91020807/214128848-68d6512a-41a1-4334-ad78-d74f0cf9d31c.png">
 
 
 ### Zondag 22 Januari
 
-- patroon
-- posters
-- inspiratie
+Vandaag zocht ik verder naar een passend patroon voor Safe 'n Sound. Ik speelde hier meer met strokes en vond dit wel een goede aanpak. Het patroon met één element gevuld met de gradiënt vind ik het sterkst. Ik vind dit patroon al veel beter dan het voorgaande, die was veel te druk.
+
+![image](https://user-images.githubusercontent.com/91020807/214280578-670f53cf-6723-4807-91e7-0c46aba674ad.png)
+
+Vandaag ging ik ook verder met het designen van een poster. Ik probeerde hier vooral in Illustrator verschillende technieken uit met typografie om een leuk effect te bekomen, maar dit nam een beetje weg van het feit dat het nog steeds een campagne is. Als ik kijk naar campagnebeelden is dit vaak vrij simpel en niet te druk zodat de message duidelijk wordt, dus heb ik op het laatst ook nog een simpeler design toegepast met de visual die ik als eerste maakte. Hierop staat de quote die ik haalde uit de campagne van Safe 'n Sound waar ik mijn visual op baseerde. 
+
+![image](https://user-images.githubusercontent.com/91020807/214284445-46cdc5a3-3a6f-4096-b6f7-85261140054e.png)
+
+Ik haalde de beste 3 eruit en plaatste ze in een mock-up om te zien welke ik het sterkste vond. Dit vond ik toch wel de laatste
+
+![image](https://user-images.githubusercontent.com/91020807/214283992-6fe0d2f9-1998-4ff3-9fda-afced29a8e81.png)
