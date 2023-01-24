@@ -21,4 +21,19 @@ Voor het coaching met Cami had ik een aantal vragen voorbereid. Ik zit nog altij
 
 Ik toonde ook de visuele elementen die ik de afgelopen dagen maakte, waar Cami mij op wist te vertellen dat het beeld leuk is om naar te kijken, maar dat het nog geen doel heeft. Campagnes worden opgesteld door strategiën, gaat het bijvoorbeeld over awareness of moet de doelgroep eerder iets doen? Ook moet ik nadenken over waar de campagne zal plaatsvinden (op straat, op sociale media, op een site). Indien ik dan kies om een campagne uit te werken zal het hele verhaal van de rebranding ook meer tot stand komen. 
 
+### Maandag 23 Januari door _peers_
+
+* Nog een kleine aanpassing aan de condoomhond (staartje)
+* Animatie?
+* waar toon ik in de branding dat ik 3D ga gebruiken voor de visuals?
+
+### Maandag 24 Januari door _Frédéric_
+
+* Context!
+* Van waar komt mijn design? Context nodig. (Ik heb geen keuzes gemaakt omdat ik het zelf mooi vindt, dus duidelijk vermelden)
+* Waarom heb ik aan rebranding gedaan? Context nodig.
+* Wat maakt de rebrand beter voor het merk?
+* Meer uitwerkingen van de rebranding.
+* Dribbble is geen goeie bron voor sterke brand books!
+
 
