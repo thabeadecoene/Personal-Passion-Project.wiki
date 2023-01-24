@@ -36,4 +36,6 @@ Ik toonde ook de visuele elementen die ik de afgelopen dagen maakte, waar Cami m
 * Meer uitwerkingen van de rebranding.
 * Dribbble is geen goeie bron voor sterke brand books!
 
+### Dinsdag 25 Januari door _coach_
+
 
