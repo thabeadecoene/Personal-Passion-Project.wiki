@@ -38,4 +38,4 @@ Ik toonde ook de visuele elementen die ik de afgelopen dagen maakte, waar Cami m
 
 ### Dinsdag 25 Januari door _coach_
 
-
+Het verhaal van mijn campagne moet duidelijker worden. Ik weet wat ik wil doen, maar er is geen overkoepelende message in de campagne en hier moet ik nog eens naar op zoek gaan. Oorsponkelijk was het het idee om de Rave Safe campagne te revampen, maar dan voegde ik hier nog niet echt een meerwaarde aan toe. Ik merk wel dat dit hetgene is waar ik het meeste moeilijkheden mee heb gehad deze opdracht en dat is het zoeken van een sterk campagne-verhaal. Ik wil dit ook écht goed doen omdat campagnes blijven hangen als ze kloppen en een overtuigen.
