@@ -24,7 +24,7 @@ De nieuwe stand van Safe 'n Sound moet veel meer aanspreken, dus wilde ik mij hi
 
 Vandaag ging ik als eerste verder met de stand. Ik verhuisde de tafel en de pouf en voegde zelf een tweede toe. Ook voegde ik een spiegel toe aan de stand omdat wanneer jongeren op een rave drugs hebben genomen ze vaak aan elkaar vragen of 'je het kan zien', dus voegde ik daar de quote 'ja, je kan het zien' aan toe. Persoonlijk vind ik deze quote iets te direct, dus zal ik hier nog een andere verwoording voor zoeken.
 
-![v11](https://user-images.githubusercontent.com/91020807/214678762-75b39863-9c64-4f45-93aa-f5c7ec1d70ad.png)
+![image](https://user-images.githubusercontent.com/91020807/214680961-c9ec5c66-5ae8-4a6e-98d0-d934a9e50de2.png)
 
 Ik ging ook opnieuw verder met het designen van de condoom-verpakking. Ik vond uiteindelijk een ontwerp waar ik overtuigd door was, dus maakte ik de verdere verpakking. De condoom zou namelijk een trifold zijn, met op de laatste bladzijde de gratis condoom. Ik ben wel nog op zoek naar iets informatief om erbij te plaatsen.
 
