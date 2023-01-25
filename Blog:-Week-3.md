@@ -8,10 +8,32 @@ In de middag had ik dan een feedback-moment met Frédéric in verband met design
 
 ### Dinsdag 24 Januari
 
+Vanochtend had ik opnieuw het wekelijks coachingmoment met Cami, hier hadden we het vooral over de campagne die ik aan het creëeren ben. Ik ging daarna dus opnieuw aan de slag met het brainstormen naar leuke titels voor de campagne. Hier kwamen 'Be safe' en 'Party Smarter' uit. Ik wil met deze campagne de doelgroep bewust maken over de gevaren van sommige zaken in het uitgaansleven en ze terwijl ook duidelijk maken dat Safe 'n Sound klaarstaat indien ze vragen hebben rond seks, drugs en gehoorschade. De campagne zal te zien zijn op sociale media, maar ook op de Safe 'n Sound standen die te vinden zullen zijn op raves in Vlaanderen.
+
+![image](https://user-images.githubusercontent.com/91020807/214671156-d2465e7f-15ab-46f9-9ccc-0d097887b900.png)
+
+Ik nam daarna het logo nog eens onder handen omdat ik het iets te druk vond. Ik probeerde verschillende zaken uit en koos ervoor om bepaalde details en ook kleur weg te laten en een outline toe te voegen. Ik vind dit persoonlijk een betere voorstelling van het logo, want less is more.
+
+![image](https://user-images.githubusercontent.com/91020807/214675536-5c49bd2f-57e3-4c61-953e-55724a2f8c03.png)
+
+De nieuwe stand van Safe 'n Sound moet veel meer aanspreken, dus wilde ik mij hier ook eens mee bezighouden. Zo schetste ik eerst een idee, maar ging ik al snel aan de slag in Blender. Er moet sowieso een soort tafel en stoelen aanwezig zijn voor de peers en de doelgroep om daar informatie te vragen of een babbeltje te slaan. Er is ook een soort zetel aanwezig voor de feestganger die even nood hebben aan rust. Ik maakte een finale render voor de dag, maar ga hier morgen mee verder.
+
+![image](https://user-images.githubusercontent.com/91020807/214677746-d0dae6a0-6674-4a4b-aef9-9f84390f80c5.png)
 
 ### Woensdag 25 Januari
 
+Vandaag ging ik als eerste verder met de stand. Ik verhuisde de tafel en de pouf en voegde zelf een tweede toe. Ook voegde ik een spiegel toe aan de stand omdat wanneer jongeren op een rave drugs hebben genomen ze vaak aan elkaar vragen of 'je het kan zien', dus voegde ik daar de quote 'ja, je kan het zien' aan toe. Persoonlijk vind ik deze quote iets te direct, dus zal ik hier nog een andere verwoording voor zoeken.
 
+![v11](https://user-images.githubusercontent.com/91020807/214678762-75b39863-9c64-4f45-93aa-f5c7ec1d70ad.png)
+
+Ik ging ook opnieuw verder met het designen van de condoom-verpakking. Ik vond uiteindelijk een ontwerp waar ik overtuigd door was, dus maakte ik de verdere verpakking. De condoom zou namelijk een trifold zijn, met op de laatste bladzijde de gratis condoom. Ik ben wel nog op zoek naar iets informatief om erbij te plaatsen.
+
+![image](https://user-images.githubusercontent.com/91020807/214679726-e45b6915-5f19-465b-9c7a-47944e290d20.png)
+![Mock-up](https://user-images.githubusercontent.com/91020807/214679806-18d872f7-e482-4e67-bbc9-c309efedd1e6.png)
+
+Ik ging als laatste ook nog eens aan de slag met de posters. Ik heb verschillende zaken uitgeprobeerd, maar ben uiteindelijk het meest overtuigd door het simpelere design. Die brengt de boodschap duidelijk over. Ik speelde nog met verschillende composities, maar ik denk dat de officiële indeling van de posters er is.
+
+![image](https://user-images.githubusercontent.com/91020807/214680403-10a828a6-e7a7-4c1a-ae49-1187fb4d8804.png)
 
 ### Donderdag 26 Januari
  
