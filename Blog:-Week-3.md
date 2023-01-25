@@ -15,6 +15,8 @@ Vanochtend had ik opnieuw het wekelijks coachingmoment met Cami, hier hadden we 
 Ik nam daarna het logo nog eens onder handen omdat ik het iets te druk vond. Ik probeerde verschillende zaken uit en koos ervoor om bepaalde details en ook kleur weg te laten en een outline toe te voegen. Ik vind dit persoonlijk een betere voorstelling van het logo, want less is more.
 
 ![image](https://user-images.githubusercontent.com/91020807/214675536-5c49bd2f-57e3-4c61-953e-55724a2f8c03.png)
+![image](https://user-images.githubusercontent.com/91020807/214681375-a205d84e-ae35-4816-bfd2-e4256fca3739.png)
+
 
 De nieuwe stand van Safe 'n Sound moet veel meer aanspreken, dus wilde ik mij hier ook eens mee bezighouden. Zo schetste ik eerst een idee, maar ging ik al snel aan de slag in Blender. Er moet sowieso een soort tafel en stoelen aanwezig zijn voor de peers en de doelgroep om daar informatie te vragen of een babbeltje te slaan. Er is ook een soort zetel aanwezig voor de feestganger die even nood hebben aan rust. Ik maakte een finale render voor de dag, maar ga hier morgen mee verder.
 
