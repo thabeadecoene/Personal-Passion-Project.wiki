@@ -12,3 +12,5 @@ Safe ‘n Sound is er voor de bezoekers van evenementen, festivals en clubs in d
 
 Aangezien Safe 'n Sound geen algemene huisstijl heeft en dit ook zelf aangaf, besloot ik om een gedeeltelijke rebranding van het merk onder handen te nemen. Dit zal ik doen door primair en secundair onderzoek, zodat ik de juiste visuele keuzes kan maken voor het merk. 
 
+Om de rebranding van Safe 'n Sound verder uit te werken ging ik aan de slag met het uitwerken van de Party Smarter campagne. 
+
