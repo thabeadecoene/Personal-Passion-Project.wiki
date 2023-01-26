@@ -38,7 +38,17 @@ Ik ging als laatste ook nog eens aan de slag met de posters. Ik heb verschillend
 ![image](https://user-images.githubusercontent.com/91020807/214680403-10a828a6-e7a7-4c1a-ae49-1187fb4d8804.png)
 
 ### Donderdag 26 Januari
+
+Ik ging vandaag allereerst aan de slag met het animeren van het logo die ik heb ontworpen. Het pictogram staat voor peer-support, awareness en information en dat kan je allemaal in het logo terugvinden. Dit wou ik dus voorstellen in een animatie die zal gebruikt worden in digitale media. Ik zorgde voor een loop zodat de animatie seamless kan blijven doorgaan.
+
+![pictogram](https://user-images.githubusercontent.com/91020807/214951078-5c2d493e-0806-48e2-98fc-8b413fac3f22.gif)
+
+Ik hield me daarna nog even bezig met het Brand book. Zo designde ik een sticker en bewerkte ik een foto van een rave en zette die in zwart-wit omdat foto's zo voorgesteld zullen worden. Ook paste ik nog wat copy aan en verwijderde ik overtollige pagina's.
+
+Als laatste opende ik Blender en begon ik aan een nieuwe visual, nl. die voor het gebruiken van oordoppen. Ik had het idee om oordoppen in een pilstrip te steken, dus ging ik aan het werk. Hieronder zie je enkele exports van mijn proces vandaag. Ik ga hier morgen mee verder.
  
+![image](https://user-images.githubusercontent.com/91020807/214952610-89eb6a86-cfb3-4fdb-a4ec-b2529a8e415d.png)
+
 
 ### Vrijdag 27 Januari
 
