@@ -24,9 +24,21 @@ Designing Interfaces Book by Jenifer Tidwell
 
 ## Safe ‘n Sound
 
+[website](https://safensound.be/)
+
+[Instagram](https://www.instagram.com/safensoundpeersupport/)
+
+[SNS VAD](https://www.vad.be/artikels/detail/safe-n-sound)
+
+[SNS Productfolders](https://www.vad.be/catalogus/detail/productfolders-safe-n-sound)
+
+[SNS Projectdoelstellingen](https://www.zorggroepzin.be/safe-n-sound)
+
 [Artikel Knack](https://www.knack.be/nieuws/belgie/maatschappij/festivalgangers-gebruiken-nu-eenmaal-drugs-wij-proberen-vooral-de-schade-te-beperken/)
 
 [Rave Safe](https://safensound.be/?product=rave-safe)
+
+
 
 ## Campaigns
 
