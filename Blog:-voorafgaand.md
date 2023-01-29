@@ -3,13 +3,20 @@
 
 Ik startte mijn onderzoek naar alle vzw’s gesitueerd in België. Ik vond een lijst op [vrijwilligers.be](http://vrijwilligers.be) waar alle, maar dan ook echt alle vzw’s opgelijst staan van A-Z. Ik ging door de lijst en noteerde (naast vzw’s waar ik zelf aan dacht) de organisaties die me aanspreekten. Dit waren er een hele hoop. 
 
+![image](https://user-images.githubusercontent.com/91020807/215322830-f0b0915d-dd7f-4424-9868-a401cfd1929c.png)
+
 ## Donderdag 3 november
 
-Ik maakte al een Pinterest bord zodat ik hier mijn ideeën al even kon laten broeien. 
+Ik maakte al een [Pinterest bord](https://www.pinterest.com/thabeadecoene/personal-passion-project/) zodat ik hier mijn ideeën al even kon laten broeien. 
 
 Ik sliep een nachtje over de oplijsting die ik maakte en ging aan de slag met divergeren van de organisaties. Hier hield ik een lijst van een 20-tal organisaties over. Nu was het het moment om te gaan zien in welke organisaties er het meeste potentieel zat.
 
+![image](https://user-images.githubusercontent.com/91020807/215323374-f0ce60aa-61f9-4b0e-b498-29746f29a498.png)
+
 In FigJam ging ik aan de slag met het verder divergeren van de overgebleven organisaties. Ik hield na wat verder onderzoek nog 5 ideeën over. Deze waren volgens mij vrij sterke ideeën, dus besloot ik om aan peers te vragen of ze de overgebleven ideeën wilden ranken.
+
+![image](https://user-images.githubusercontent.com/91020807/215323493-35ca1b19-036a-450e-bf2d-fd7a7decc722.png)
+
 
 ## Maandag 7 november
 
@@ -23,6 +30,7 @@ Vandaag kreeg ik antwoord op mijn mail van Safe 'n Sound. Hier werd er verteld d
 
 Vandaag was er voor de eerste keer mogelijkheid tot feedback over de Personal Passion Project. Ik ging hier op consult met een aantal voorstellen voor welke kant ik op wil. Hier werd al snel duidelijk dat er verbetering nodig is in Safe 'n Sound hun branding. Ik wil dus van Safe 'n Sound een benaderbaar bedrijf maken door hun branding visueel aantrekkelijker te maken voor de doelgroep. Afhankelijk van de grootte van de rebranding kan ik dan ook eens kijken naar hun website om daar dan enige verbetering in te brengen.
 
+![SNS antwoord mail](https://user-images.githubusercontent.com/91020807/215323530-a82c715b-535f-425d-85ec-fec0705b619d.png)
 
 ## Zondag 27 November
 
