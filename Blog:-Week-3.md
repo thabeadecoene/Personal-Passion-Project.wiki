@@ -61,9 +61,15 @@ Ik begon ook met een nieuwe visual, namelijk die voor de "eat-rave-sleep-repeat"
 ![Screenshot 2023-01-28 at 14 38 20 (2)](https://user-images.githubusercontent.com/91020807/215269519-2a27a8c9-2b57-4e57-b4ee-5ca60cd92468.png)
 
 
-
 ### Zaterdag 28 Januari
 
+Ik startte mijn werkdag met het invullen van mijn blog. Vervolgens ging ik dan verder aan de slag in Blender. Ik werkte verder aan de batterij maar merkte hier al snel dat dit moeilijker ging. Ik kreeg het licht niet goed waardoor het glas alles verduisterd en er niet echt iets te zien is binnenin. Ik vind de batterij zelf ook niet zo mooi dus besloot ik om die opnieuw te modellen.
+
+![image](https://user-images.githubusercontent.com/91020807/215326134-b97be641-233a-46de-b76e-1f4c858b11c2.png)
+
+Later begon ik met het voorbereiden van mijn testpresentatie tekst en sloot ik de werkdag af met het afwerken van de visual voor de oordoppen. Ik twijfelde tussen twee ideeën, maar besloot toch om de visual met de doos te gebruiken. De andere visual kan ik dan gebruiken als de oordoppen die Safe 'n Sound naast de condooms ook gratis zal uitdelen.
+
+![image](https://user-images.githubusercontent.com/91020807/215326315-7665be70-bab5-4ac0-9fc5-57722d083129.png)
 
 ### Zondag 29 Januari
 
