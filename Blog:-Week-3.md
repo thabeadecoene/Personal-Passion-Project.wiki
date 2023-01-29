@@ -52,6 +52,15 @@ Als laatste opende ik Blender en begon ik aan een nieuwe visual, nl. die voor he
 
 ### Vrijdag 27 Januari
 
+Vandaag werkte ik, naast het opstellen van mijn derde proces report, vooral verder in blender. Ik experimenteerde verder met de visual voor de oordoppen en bekwam een bijna finaal beeld. Het heeft nog enkele finishing touches nodig. 
+
+![image](https://user-images.githubusercontent.com/91020807/215269219-eeaa1ce2-15e3-42f9-939f-5bbc30593ee3.png)
+
+Ik begon ook met een nieuwe visual, namelijk die voor de "eat-rave-sleep-repeat", hier zou ik een batterij opvullen met kussens en icons voor eten en feesten. Zo bekwam ik dus vanavond nog de batterij en al enkele kussens, maar hier ga ik nog aan verder werken.
+
+![Screenshot 2023-01-28 at 14 38 20 (2)](https://user-images.githubusercontent.com/91020807/215269519-2a27a8c9-2b57-4e57-b4ee-5ca60cd92468.png)
+
+
 
 ### Zaterdag 28 Januari
 
