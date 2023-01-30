@@ -73,3 +73,14 @@ Later begon ik met het voorbereiden van mijn testpresentatie tekst en sloot ik d
 
 ### Zondag 29 Januari
 
+Vandaag begon ik met het opstellen van de slides voor de testpresentatie. Deze slides zijn nog niet 100% gedesigned, maar hebben wel al vorm. Ik stelde de slides op op basis van de tekst die ik gisteren schreef. Ik pastte de tekst nog een klein beetje aan zodat ik zeker een goede structuur heb tijdens het presenteren. 
+
+![image](https://user-images.githubusercontent.com/91020807/215453308-54196e83-be74-49c8-aa3b-3409ca1a595e.png)
+
+Later op de dag begon ik met de Insta-animatie. Ik heb beslist om er één te maken als voorbeeld omdat ze toch allemaal hetzelfde formaat zullen hebben. Ik ben hier nog niet mee klaar geraakt en ga hier morgen mee verder. Ik vind persoonlijk dat het droog overkomt, dus ik ga nog op zoek naar interessante animaties om het aantrekkelijker te maken.
+
+![Screenshot 2023-01-30 at 11 38 59 (2)](https://user-images.githubusercontent.com/91020807/215454584-adc3fe49-44a6-4729-bef4-a64c3e68e626.png)
+
+Als laatste werkte ik dan nog verder aan de voorlaatste visual in Blender, nl. de batterij. Ik bracht hier nog de nodige aanpassingen aan en voegde discoballen en lolly's toe. Het glas ziet er al veel beter uit dan gisteren, toen was de scene heel donker en het glas wazig, maar dit is nu opgelost.
+
+![image](https://user-images.githubusercontent.com/91020807/215453106-7a9da080-1deb-461e-ba3e-cef1f5ab505a.png)
