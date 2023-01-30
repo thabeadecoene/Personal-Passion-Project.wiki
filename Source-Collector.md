@@ -62,3 +62,5 @@ Designing Interfaces Book by Jenifer Tidwell
 
 [THE BIGGEST DESIGN TRENDS OF 2022](editorx.com/shaping-design/digital-design-trends-2022)
 
+[How to make a chain in Blender](https://www.google.com/search?q=chain+blender&oq=chain+blender&aqs=chrome..69i57j0i22i30l3j0i15i22i30j0i22i30l5.1770j0j9&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:94eb7a31,vid:2odLe2ky7Q0)
+
