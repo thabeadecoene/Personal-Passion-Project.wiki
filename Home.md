@@ -10,7 +10,7 @@ Safe 'n Sound is een peer-support concept die vooral te vinden is op raves in Vl
 
 ## Concept
 
-Aangezien Safe 'n Sound geen algemene huisstijl heeft en dit ook zelf aangaf, besloot ik om een rebranding van het merk onder handen te nemen. Dit zal ik doen door primair en secundair onderzoek, zodat ik de juiste visuele keuzes kan maken voor het merk. Ik creëerde hiervoor het [Safe 'n Sound Brand Book](https://www.flipsnack.com/FBA89966AED/brand-book-ppp-xp5etxgseo.html). Hier kan je de nieuwe branding helemaal ontdekken.
+Aangezien Safe 'n Sound geen algemene huisstijl heeft en dit ook zelf aangaf, besloot ik om een rebranding van het merk onder handen te nemen. Dit zal ik doen door primair en secundair onderzoek, zodat ik de juiste visuele keuzes kan maken voor het merk. Ik creëerde hiervoor het [Safe 'n Sound Brand Book](https://www.flipsnack.com/FBA89966AED/brand-book-ppp-zhjazdw8a6.html). Hier kan je de nieuwe branding helemaal ontdekken.
 
 Om de rebranding van Safe 'n Sound verder uit te werken ging ik aan de slag met het uitwerken van de #partysmarter campagne. Deze bestaat uit 5 awareness posters die ik verzamelde uit de voorgaande Rave Safe campagne van de organisatie. Deze posters spraken totaal niet aan, maar hadden wel nog steeds een mooie boodschap. Ik besloot om 5 posters te kiezen die ik het meest belangrijk vond om veilig te raven. Van elke poster zou er een bijhorende Instagram-post zijn, ik werkte er hiervan één uit als voorbeeld.
 
