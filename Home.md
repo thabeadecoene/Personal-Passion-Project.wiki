@@ -4,8 +4,6 @@ Welkom bij mijn Personal Passion Project wiki! Hier kan je verschillende zaken t
 
 [Pinterest](https://www.pinterest.com/thabeadecoene/personal-passion-project/)
 
-[Brand Book by me](https://www.flipsnack.com/FBA89966AED/brand-book-ppp-xp5etxgseo.html)
-
 ## Safe 'n Sound
 
 Safe 'n Sound is een peer-support concept die vooral te vinden is op raves in Vlaanderen. Daar kan je de infostanden samen met de peer-supporters van de organisatie terugvinden. Je kan bij hen terecht voor informatie over alcohol en andere partydrugs, gehoorschade en veilig vrijen. Ze proberen zo veel mogelijk te risico's te minimaliseren voor mensen die gebruiken of eraan denken zonder drugs te verbieden.
