@@ -1,3 +1,7 @@
+
+[Toggl_Track_Week2.pdf](https://github.com/thabeadecoene/Personal-Passion-Project/files/10558143/Toggl_Track_Week2.pdf)
+
+
 ### Maandag 16 Januari
 
 Vandaag begon ik met het verder uitwerken van de visuele elementen. Zo nam ik de ballonhond van op de affiche nog eens onder handen en sbesloot ik om Blender te openen. Hier begon ik aan met de instelling dat ik de zaken die ik wil realiseren eerst zal proberen voordat ik ze uitsluit. Zo ga ik dan ook proberen om zo realistisch mogelijk te werken om zo clean beelden te krijgen. 
