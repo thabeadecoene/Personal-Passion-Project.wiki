@@ -37,3 +37,5 @@ Het meeste werkte ik vandaag aan het afwerken van het brand-book. Nu ik alle ass
 https://www.flipsnack.com/FBA89966AED/brand-book-ppp-xn0bs8pd1j.html
 
 ## Woensdag 1 Februari
+
+De laatste loodjes zijn bereikt! Vandaag bereidde ik alles voor om in te dienen. Ik vulde het laatste proces report en de core project statement in. Ook verzamelde ik alle finale assets zodat ik het design gedeelte ook al kon indienen. Voor de rest van de dag ga ik mijn presentatie van morgen voorbereiden.
