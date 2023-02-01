@@ -1,3 +1,7 @@
+
+[Toggl_Track_Week1.pdf](https://github.com/thabeadecoene/Personal-Passion-Project/files/10558139/Toggl_Track_Week1.pdf)
+
+
 ## Maandag 9 Januari
 
 Vandaag werkte ik vooral verder aan de huidige branding. Zo heb ik eens wat geëxperimenteerd met verschillende patronen en verschillende vormen, toch vind ik deze nog te generiek en zou het toch wel beter zijn als deze wat interessanter zouden zijn. Daarnaast maakte ik de officiële beslissing voor het kleurenpallet, en hier ben ik toch wel door overtuigd. 
