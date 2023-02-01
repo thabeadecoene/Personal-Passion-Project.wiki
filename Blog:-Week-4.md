@@ -20,4 +20,16 @@ Ik werkte dan ook nog verder aan de instagram-post animation. Ik maakte van de c
 
 ## Dinsdag 31 Januari
 
+Vandaag was het vooral het moment om al mijn verschillende assets af te werken. Zo maakte ik een final export van alle visuals die op de posters zullen komen. 
+
+![image](https://user-images.githubusercontent.com/91020807/216018538-5360fdce-3b48-4d0a-bfff-e33e47a4b53c.png)
+
+Ook bracht ik nog de nodige tweaks aan aan de Instagram-animatie. Zo ging ik op zoek naar een leuk muziekje die past bij de mood die moe overgebracht worden. Ik pastte nog wat zaken aan zodat alles er natuurlijk uitzag en ik tevreden was met het resultaat. Dit zorgt ervoor dat de Instagram-animatie nu aanvoelt als één geheel. Morgen ga ik deze dan nog in een mock-up steken.
+
+https://user-images.githubusercontent.com/91020807/216015411-e4b9cb35-f8a7-4417-a564-1cc4ba6d8950.mp4
+
+Het meeste werkte ik vandaag aan het afwerken van het brand-book. Nu ik alle assets heb kan ik eindelijk alles tot in de puntjes afwerken. Zo maakte ik een geanimeerde mock-up van de posters hoe deze er zouden uitzien na elkaar. Ik voegde de mock-up vervolgens toe aan het brand book en maakte ook een onderdeel aan voor de campagne. Ik verschoof nog een aantal elementen en maakte zaken mooier tot ik overtuigd was. 
+
+https://www.flipsnack.com/FBA89966AED/brand-book-ppp-xn0bs8pd1j.html
+
 ## Woensdag 1 Februari
