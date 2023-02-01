@@ -1,3 +1,7 @@
+
+[Toggl_Track_Week3.pdf](https://github.com/thabeadecoene/Personal-Passion-Project/files/10558146/Toggl_Track_Week3.pdf)
+
+
 ### Maandag 23 Januari
 
 Deze ochtend was het peer-to-peer waar we feedback konden geven op elkaars opdracht. Dit was ook een leuk moment om eens te zien van elkaar waar iedereen mee bezig is. Voor mij was het echter ook een leermoment omdat ik toch wel vond dat mijn project iets minder sterk staat omdat er nog niet echt een overkoepelend verhaal is. 
